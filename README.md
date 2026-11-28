@@ -66,6 +66,17 @@ TuxOS se apoya en el trabajo de muchos proyectos: Arch Linux, KDE, CachyOS, arch
 
 Logo: la mascota Tux fue creada por Larry Ewing usando GIMP, y se usa bajo los términos de su licencia, que permite usarla y modificarla dando crédito al autor ("Larry Ewing and The GIMP"). Las versiones de TuxOS (fondos, pantalla de arranque y el logo en bloques de color de la terminal) son adaptaciones a partir de ese diseño original.
 
+## Código fuente
+
+TuxOS está armado con paquetes de **Arch Linux** y de **CachyOS**, cada uno con su propia licencia (GPL, LGPL, MIT y otras). La lista exacta de paquetes y versiones de cada ISO está en el archivo `pkglist.x86_64.txt` de su [release](../../releases).
+
+El código fuente de esos paquetes se puede conseguir en:
+
+- **Arch Linux**: la receta de compilación (PKGBUILD) de cada paquete está en [gitlab.archlinux.org/archlinux/packaging/packages](https://gitlab.archlinux.org/archlinux/packaging/packages), e indica de dónde se descarga el código original. Las versiones anteriores de los paquetes están en el [Arch Linux Archive](https://archive.archlinux.org/).
+- **CachyOS**: el kernel `linux-cachyos` está en [github.com/CachyOS/linux-cachyos](https://github.com/CachyOS/linux-cachyos), y los demás paquetes de su repositorio (entre ellos `cachyos-calamares`, `mesa`, `sddm` y `linux-firmware`) en [github.com/CachyOS/CachyOS-PKGBUILDS](https://github.com/CachyOS/CachyOS-PKGBUILDS).
+
+**Oferta de código fuente:** si necesitás el código fuente correspondiente de cualquier paquete incluido en una ISO de TuxOS, abrí un *issue* en este repositorio indicando el paquete y la versión, y te lo entregamos sin cargo. Esta oferta vale por al menos tres años desde la publicación de cada versión.
+
 ## Licencia
 
 El código propio de TuxOS (scripts de construcción, Actualizador de TuxOS y archivos de configuración) se distribuye bajo la GNU General Public License v3.0 o posterior (GPL-3.0-or-later).
